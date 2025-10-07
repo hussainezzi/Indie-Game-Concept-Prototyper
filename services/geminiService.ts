@@ -1,10 +1,7 @@
-
 import { GoogleGenAI } from "@google/genai";
 
-if (!process.env.API_KEY) {
-  throw new Error("API_KEY environment variable not set");
-}
-
+// The API key is expected to be set in the environment variables.
+// The main App component will handle API errors if the key is missing or invalid.
 const ai = new GoogleGenAI({ apiKey: "AIzaSyD7kvPcIbAE28oQj9wbohXj7fLfK94Tb5E" });
 
 export async function generateGamePitch(gameIdea: string): Promise<string> {

@@ -1,9 +1,9 @@
-
 import React, { useState, useCallback } from 'react';
 import { generateGamePitch, generateImages, generateCharacterNarrative } from './services/geminiService';
 import type { ImageUrl } from './types';
 import { Loader } from './components/Loader';
 import { ImageGrid } from './components/ImageGrid';
+import { WorkflowTutorial } from './components/WorkflowTutorial';
 
 type LoadingState = {
   pitch: boolean;
@@ -114,6 +114,7 @@ const App: React.FC = () => {
             Indie Game Concept Prototyper
           </h1>
           <p className="mt-4 text-lg text-gray-300">Bring your game ideas to life with the power of AI.</p>
+          <WorkflowTutorial />
         </header>
 
         {error && (
